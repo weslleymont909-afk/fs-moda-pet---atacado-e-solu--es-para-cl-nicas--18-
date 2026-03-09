@@ -13,7 +13,7 @@ const SizeTable: React.FC = () => {
 
         <div className="flex flex-col gap-8 items-center">
           <img 
-            src="https://i.postimg.cc/sXFscT8h/Whats-App-Image-2026-02-23-at-17-50-27.jpg" 
+            src="https://i.postimg.cc/L5SPqyDN/image.png" 
             alt="Tabela de Tamanhos FS Moda Pet 1" 
             className="w-full max-w-5xl rounded-2xl shadow-md border border-slate-100"
           />
